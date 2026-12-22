@@ -45,6 +45,7 @@ Select a still to open the full image. Time is second:frame at 24 fps, counting 
 | [<img width="132" alt="04 / New skins" src="../web/thumbs/keys-swap-03-costumes.webp">](../keys/swap/03-costumes.webp) | **04 / New skins**<br>Желток в красном плаще и аксолотль в скафандре. | [02-03-costumes](../prompts/used/02-03-costumes.txt) |
 | [<img width="132" alt="05 / Jump" src="../web/thumbs/keys-swap-04-jump.webp">](../keys/swap/04-jump.webp) | **05 / Jump**<br>Финальная поза для генерации. Точная склейка в готовом монтаже выбрана отдельно. | [02-04-action](../prompts/used/02-04-action.txt) |
 | [<img width="132" alt="Jump plate" src="../web/thumbs/keys-swap-jump-plate.webp">](../keys/swap/jump-plate.png) | **Jump plate**<br>Вторая заготовка фона для возврата к прыжку. | [02-04-action](../prompts/used/02-04-action.txt) |
+| [<img width="132" alt="World Portal · EKZA × OMOBA" src="../web/thumbs/keys-portals-world-portal.webp">](../keys/portals/world-portal.jpg) | **World Portal · EKZA × OMOBA**<br>Оригинальный фон главной EKZA. Синий проводник смотрит на центральное кольцо. Начинаем над мостами, спускаемся к одному из авторов и следуем за героем в игру. | — |
 
 ## Expressions
 

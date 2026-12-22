@@ -28,11 +28,17 @@ The [performance prompt](prompts/used/02-04-action.txt) takes five images in ord
 
 [Ready](keys/swap/00-ready.webp) → [Discovery](keys/swap/01-discovery.webp) → [Crossed](keys/swap/02-swap.webp) → [New costumes](keys/swap/03-costumes.webp) → [Jump](keys/swap/04-jump.webp)
 
+## 03 · World Portal
+
+[![A floating blue guide above the ring and its radial bridges](web/thumbs/keys-portals-world-portal.webp)](keys/portals/world-portal.jpg)
+
+The [original EKZA homepage background](keys/portals/world-portal.jpg) is the starting point for the OMOBA story. The blue guide looks down at a glowing ring. Follow one bridge to the people making a hero, then follow the hero through the gate. The source JPEG is 1920 × 1071 and contains no website copy or panels.
+
 ## Inside the collection
 
 | Material | What to look for |
 | --- | --- |
-| [40 stills](frames/README.md) | 16 edited frames, 13 reference images, 6 expressions, 3 rig renders and 2 brand marks. Full-size files open from each thumbnail. |
+| [41 stills](frames/README.md) | 16 edited frames, 14 reference images, 6 expressions, 3 rig renders and 2 brand marks. Full-size files open from each thumbnail. |
 | [25 prompts](prompts/README.md) | 11 production prompts and 14 untested adaptations for 9:16 and 16:9. Text, settings and reference order are linked. |
 | [Blender](models/orbit/Orbit-Rig.blend) · [GLB](models/orbit/Orbit.glb) | The Orbit silhouette, a pose rig and a baked greeting. Facial expressions and clothing belong to the visual studies. |
 | [Direction](docs/style.md) · [Camera](docs/camera.md) | Colour, scale, comic timing, the transition back to the mark and separate camera paths for the two formats. |
@@ -43,7 +49,7 @@ Download the repository and open **[index.html](index.html)** locally for the in
 ## Continue the series
 
 ```sh
-python3 tools/catalog.py new 03-echo
+python3 tools/catalog.py new 04-echo
 ```
 
 The command creates a brief and a performance prompt in a new study folder. Keep each experiment in its own directory. [How to add a study](studies/README.md) explains the review process and catalog checks. Store only stills, models and text here. Video and audio masters stay outside Git.

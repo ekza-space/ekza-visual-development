@@ -260,6 +260,13 @@ window.EKZA = {
       "thumb": "web/thumbs/keys-swap-jump-plate.webp"
     },
     {
+      "file": "keys/portals/world-portal.jpg",
+      "group": "keys",
+      "title": "World Portal · EKZA × OMOBA",
+      "note": "Оригинальный фон главной EKZA. Синий проводник смотрит на центральное кольцо. Начинаем над мостами, спускаемся к одному из авторов и следуем за героем в игру.",
+      "thumb": "web/thumbs/keys-portals-world-portal.webp"
+    },
+    {
       "file": "cast/01-blue.webp",
       "group": "cast",
       "title": "Blue",

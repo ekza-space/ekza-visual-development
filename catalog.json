@@ -1,0 +1,970 @@
+{
+  "title": "EKZA Space",
+  "version": 1,
+  "fps": 24,
+  "default_format": "9:16",
+  "alternate_format": "16:9",
+  "models": {
+    "blender": "models/orbit/Orbit-Rig.blend",
+    "glb": "models/orbit/Orbit.glb",
+    "controls": "models/orbit/Guide.md",
+    "fps": 30
+  },
+  "images": [
+    {
+      "file": "frames/bloom/01-studio.webp",
+      "group": "bloom",
+      "title": "The first drop",
+      "note": "Капля уже коснулась чёрной сферы. Почти весь кадр ещё монохромный.",
+      "frame": 9,
+      "prompt": "01-05-intro"
+    },
+    {
+      "file": "frames/bloom/02-sprout.webp",
+      "group": "bloom",
+      "title": "The sprout",
+      "note": "На камне появляется первый зелёный лист. Взгляд героя читается по наклону головы.",
+      "frame": 94,
+      "prompt": "01-05-intro"
+    },
+    {
+      "file": "frames/bloom/03-catch.webp",
+      "group": "bloom",
+      "title": "Catch",
+      "note": "Прозрачная капля лежит на дуге руки. Оставь просвет между рукой и ростком.",
+      "frame": 133,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/04-daisy.webp",
+      "group": "bloom",
+      "title": "Late bloomer",
+      "note": "Трава уже выросла, а ромашка запаздывает на долю секунды.",
+      "frame": 202,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/05-greeting.webp",
+      "group": "bloom",
+      "title": "Two ledges",
+      "note": "Зелёный герой слева, янтарный сосед справа. Отсюда можно начать новую сцену.",
+      "frame": 249,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/06-anticipation.webp",
+      "group": "bloom",
+      "title": "One beat before",
+      "note": "Между ладонями ещё виден зазор. Здесь заканчивается ожидание.",
+      "frame": 263,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/07-contact.webp",
+      "group": "bloom",
+      "title": "Contact",
+      "note": "Руки соприкасаются. Придержи цвет до этого момента.",
+      "frame": 264,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/08-colour.webp",
+      "group": "bloom",
+      "title": "Colour breaks",
+      "note": "Всплеск раскрывается над головами и оставляет обе фигуры читаемыми.",
+      "frame": 276,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/09-world.webp",
+      "group": "bloom",
+      "title": "A world shared",
+      "note": "Радуга связывает острова, а туман разделяет планы. Найди героев в нижней части кадра.",
+      "frame": 353,
+      "prompt": "01-06-world"
+    },
+    {
+      "file": "frames/bloom/10-orbit.webp",
+      "group": "bloom",
+      "title": "Closing orbit",
+      "note": "Одна лента обводит героя по кругу. На следующем движении фактура исчезает.",
+      "frame": 413,
+      "prompt": "01-07-return"
+    },
+    {
+      "file": "frames/bloom/11-lockup.webp",
+      "group": "bloom",
+      "title": "Home",
+      "note": "Финальный знак EKZA на светлом фоне. Для вёрстки есть отдельный оригинал.",
+      "frame": 527,
+      "prompt": "01-07-return"
+    },
+    {
+      "file": "frames/swap/01-try.webp",
+      "group": "swap",
+      "title": "First fitting",
+      "note": "Синяя улыбка в пуховике и котёнок в худи. Запомни две пары.",
+      "frame": 293,
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "frames/swap/02-cross.webp",
+      "group": "swap",
+      "title": "Wrong face",
+      "note": "Лица пересеклись, одежда осталась на месте. Ромашка по-прежнему слева.",
+      "frame": 341,
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "frames/swap/03-laugh.webp",
+      "group": "swap",
+      "title": "Double take",
+      "note": "Пауза после обмена даёт время увидеть реакцию каждого.",
+      "frame": 365,
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "frames/swap/04-lift.webp",
+      "group": "swap",
+      "title": "Lift-off",
+      "note": "Новые лица и костюмы появляются вместе. Аксолотль и желток отрываются от островов.",
+      "frame": 405,
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "frames/swap/05-return.webp",
+      "group": "swap",
+      "title": "Back to two",
+      "note": "Костюмы исчезли. Обе фигуры собираются прыгнуть, до касания шесть кадров.",
+      "frame": 429,
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "keys/bloom/04-studio.webp",
+      "group": "keys",
+      "title": "Satin black",
+      "note": "Матовый чёрный знак на бесшовной циклораме.",
+      "prompt": "01-04-studio"
+    },
+    {
+      "file": "keys/bloom/02-sprout.webp",
+      "group": "keys",
+      "title": "Pearl",
+      "note": "В отражении жемчужной поверхности видно небо. Один лист задаёт масштаб.",
+      "prompt": "01-02-sprout"
+    },
+    {
+      "file": "keys/bloom/01-grass.webp",
+      "group": "keys",
+      "title": "Living grass",
+      "note": "Фактура идёт по объёму всей фигуры. Сквозь траву видны три отдельные формы.",
+      "prompt": "01-01-grass"
+    },
+    {
+      "file": "keys/bloom/03-festival.webp",
+      "group": "keys",
+      "title": "Archipelago",
+      "note": "Светлые дальние острова и тёплые цветные мосты.",
+      "prompt": "01-03-festival"
+    },
+    {
+      "file": "keys/bloom/orbit-entry.png",
+      "group": "keys",
+      "title": "Orbit entry",
+      "note": "16-битный кадр 321 исходного дубля мира. Старт перехода к знаку.",
+      "prompt": "01-07-return"
+    },
+    {
+      "file": "keys/swap/ledge.png",
+      "group": "keys",
+      "title": "Garden plate",
+      "note": "Исходная композиция двух островков для первого образа. Полосы внизу служат запасом фона.",
+      "prompt": "02-01-faces"
+    },
+    {
+      "file": "keys/swap/01-faces.webp",
+      "group": "keys",
+      "title": "Blue & kitten",
+      "note": "Исходный дуэт до подгонки облаков. Отсюда взяты выражения лиц для второй сцены.",
+      "prompt": "02-01-faces"
+    },
+    {
+      "file": "keys/swap/00-ready.webp",
+      "group": "keys",
+      "title": "01 / Ready",
+      "note": "Начало движения. Сохрани дистанцию между островами.",
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "keys/swap/01-discovery.webp",
+      "group": "keys",
+      "title": "02 / Discovery",
+      "note": "Первое появление одежды. Фон согласован с кадром обмена.",
+      "prompt": "02-01-faces"
+    },
+    {
+      "file": "keys/swap/02-swap.webp",
+      "group": "keys",
+      "title": "03 / Crossed",
+      "note": "Ромашка переезжает на котёнка, а капюшон обрамляет синюю улыбку.",
+      "prompt": "02-02-swap"
+    },
+    {
+      "file": "keys/swap/03-costumes.webp",
+      "group": "keys",
+      "title": "04 / New skins",
+      "note": "Желток в красном плаще и аксолотль в скафандре.",
+      "prompt": "02-03-costumes"
+    },
+    {
+      "file": "keys/swap/04-jump.webp",
+      "group": "keys",
+      "title": "05 / Jump",
+      "note": "Финальная поза для генерации. Точная склейка в готовом монтаже выбрана отдельно.",
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "keys/swap/jump-plate.png",
+      "group": "keys",
+      "title": "Jump plate",
+      "note": "Вторая заготовка фона для возврата к прыжку.",
+      "prompt": "02-04-action"
+    },
+    {
+      "file": "cast/01-blue.webp",
+      "group": "cast",
+      "title": "Blue",
+      "note": "Брови приподняты, взгляд направлен к соседу.",
+      "prompt": "02-01-faces",
+      "source": "keys/swap/01-faces.webp"
+    },
+    {
+      "file": "cast/02-kitten.webp",
+      "group": "cast",
+      "title": "Kitten",
+      "note": "Лиловая вязка и мягкий кремовый мех.",
+      "prompt": "02-01-faces",
+      "source": "keys/swap/01-faces.webp"
+    },
+    {
+      "file": "cast/03-wink.webp",
+      "group": "cast",
+      "title": "Wink",
+      "note": "Ромашка и рыжий воротник привязывают котёнка к левому герою.",
+      "prompt": "02-02-swap",
+      "source": "keys/swap/02-swap.webp"
+    },
+    {
+      "file": "cast/04-hoodie.webp",
+      "group": "cast",
+      "title": "Hood",
+      "note": "Бирюзовая кожа и лиловая пряжа.",
+      "prompt": "02-02-swap",
+      "source": "keys/swap/02-swap.webp"
+    },
+    {
+      "file": "cast/05-yolk.webp",
+      "group": "cast",
+      "title": "Sunny side",
+      "note": "Шапка из белка повторяет форму ромашки.",
+      "prompt": "02-03-costumes",
+      "source": "keys/swap/03-costumes.webp"
+    },
+    {
+      "file": "cast/06-axolotl.webp",
+      "group": "cast",
+      "title": "Axolotl",
+      "note": "Розовые жабры повторяют движение головы.",
+      "prompt": "02-03-costumes",
+      "source": "keys/swap/03-costumes.webp"
+    },
+    {
+      "file": "models/orbit/front.webp",
+      "group": "model",
+      "title": "Orbit / Front",
+      "note": "Вид спереди. Три части героя и две независимые дуги орбиты."
+    },
+    {
+      "file": "models/orbit/turn.webp",
+      "group": "model",
+      "title": "Orbit / Turn",
+      "note": "Поворот показывает толщину дуг и объём силуэта."
+    },
+    {
+      "file": "models/orbit/alpha.webp",
+      "group": "model",
+      "title": "Orbit / Alpha",
+      "note": "Прозрачный фон для компоновки знака."
+    },
+    {
+      "file": "brand/pearl.webp",
+      "group": "brand",
+      "title": "Pearl emblem",
+      "note": "Серебряная эмблема. Исходные пропорции героя и орбиты."
+    },
+    {
+      "file": "brand/ekza.webp",
+      "group": "brand",
+      "title": "EKZA lockup",
+      "note": "Оригинальное начертание для финала. Сохрани силуэт и интервалы между буквами."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "01-01-grass",
+      "title": "Трава и ромашка",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "1:1",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/used/01-01-grass.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ],
+      "result": "keys/bloom/01-grass.webp"
+    },
+    {
+      "id": "01-02-sprout",
+      "title": "Росток",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "1:1",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/used/01-02-sprout.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ],
+      "result": "keys/bloom/02-sprout.webp"
+    },
+    {
+      "id": "01-03-festival",
+      "title": "Фестиваль",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "1:1",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/used/01-03-festival.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        }
+      ],
+      "result": "keys/bloom/03-festival.webp"
+    },
+    {
+      "id": "01-04-studio",
+      "title": "Циклорама",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "1:1",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/used/01-04-studio.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/ekza.webp"
+        }
+      ],
+      "result": "keys/bloom/04-studio.webp"
+    },
+    {
+      "id": "01-05-intro",
+      "title": "Пролог",
+      "state": "used",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "1:1",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/used/01-05-intro.txt",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "keys/bloom/02-sprout.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-06-world",
+      "title": "Острова оживают",
+      "state": "used",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 16,
+        "aspect_ratio": "1:1",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/used/01-06-world.txt",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/02-sprout.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/03-festival.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-07-return",
+      "title": "Возврат к знаку",
+      "state": "used",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "1:1",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/used/01-07-return.txt",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/orbit-entry.png"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/ekza.webp"
+        }
+      ]
+    },
+    {
+      "id": "02-01-faces",
+      "title": "Синий герой и котёнок",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "resolution": "2k",
+        "aspect_ratio": "9:16"
+      },
+      "text_file": "prompts/used/02-01-faces.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/swap/ledge.png"
+        },
+        {
+          "role": "image",
+          "file": "cast/01-blue.webp",
+          "substitute": true
+        }
+      ],
+      "result": "keys/swap/01-faces.webp"
+    },
+    {
+      "id": "02-02-swap",
+      "title": "Обмен лицами",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "resolution": "2k",
+        "aspect_ratio": "9:16"
+      },
+      "text_file": "prompts/used/02-02-swap.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/swap/01-faces.webp"
+        }
+      ],
+      "result": "keys/swap/02-swap.webp"
+    },
+    {
+      "id": "02-03-costumes",
+      "title": "Желток и аксолотль",
+      "state": "used",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "resolution": "2k",
+        "aspect_ratio": "9:16"
+      },
+      "text_file": "prompts/used/02-03-costumes.txt",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/swap/01-faces.webp"
+        }
+      ],
+      "result": "keys/swap/03-costumes.webp"
+    },
+    {
+      "id": "02-04-action",
+      "title": "Обмен в движении",
+      "state": "used",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 8,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/used/02-04-action.txt",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/swap/00-ready.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/swap/01-discovery.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/swap/02-swap.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/swap/03-costumes.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "keys/swap/04-jump.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-01-grass-9x16",
+      "title": "Трава и ромашка",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "9:16",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/9x16/01-01-grass.txt",
+      "variant_of": "01-01-grass",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-02-sprout-9x16",
+      "title": "Росток",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "9:16",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/9x16/01-02-sprout.txt",
+      "variant_of": "01-02-sprout",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-03-festival-9x16",
+      "title": "Фестиваль",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "9:16",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/9x16/01-03-festival.txt",
+      "variant_of": "01-03-festival",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-04-studio-9x16",
+      "title": "Циклорама",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "9:16",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/9x16/01-04-studio.txt",
+      "variant_of": "01-04-studio",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/ekza.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-05-intro-9x16",
+      "title": "Пролог",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/9x16/01-05-intro.txt",
+      "variant_of": "01-05-intro",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "keys/bloom/02-sprout.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-06-world-9x16",
+      "title": "Острова оживают",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 16,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/9x16/01-06-world.txt",
+      "variant_of": "01-06-world",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/02-sprout.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/03-festival.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-07-return-9x16",
+      "title": "Возврат к знаку",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "9:16",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/9x16/01-07-return.txt",
+      "variant_of": "01-07-return",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/orbit-entry.png"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/ekza.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-01-grass-16x9",
+      "title": "Трава и ромашка",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "16:9",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/16x9/01-01-grass.txt",
+      "variant_of": "01-01-grass",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-02-sprout-16x9",
+      "title": "Росток",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "16:9",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/16x9/01-02-sprout.txt",
+      "variant_of": "01-02-sprout",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-03-festival-16x9",
+      "title": "Фестиваль",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "16:9",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/16x9/01-03-festival.txt",
+      "variant_of": "01-03-festival",
+      "references": [
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-04-studio-16x9",
+      "title": "Циклорама",
+      "state": "draft",
+      "type": "image",
+      "model": "seedream_5_5",
+      "parameters": {
+        "model": "auto",
+        "use_case": "film_story",
+        "aspect_ratio": "16:9",
+        "resolution": "2k"
+      },
+      "text_file": "prompts/16x9/01-04-studio.txt",
+      "variant_of": "01-04-studio",
+      "references": [
+        {
+          "role": "image",
+          "file": "brand/ekza.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-05-intro-16x9",
+      "title": "Пролог",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "16:9",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/16x9/01-05-intro.txt",
+      "variant_of": "01-05-intro",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "keys/bloom/02-sprout.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-06-world-16x9",
+      "title": "Острова оживают",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 16,
+        "aspect_ratio": "16:9",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/16x9/01-06-world.txt",
+      "variant_of": "01-06-world",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/02-sprout.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/01-grass.webp"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/03-festival.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/pearl.webp"
+        }
+      ]
+    },
+    {
+      "id": "01-07-return-16x9",
+      "title": "Возврат к знаку",
+      "state": "draft",
+      "type": "video",
+      "model": "seedance_2_6",
+      "parameters": {
+        "model": "auto",
+        "mode": "omni_reference",
+        "duration": 4,
+        "aspect_ratio": "16:9",
+        "resolution": "1080p",
+        "generate_audio": true,
+        "bitrate_mode": "high"
+      },
+      "text_file": "prompts/16x9/01-07-return.txt",
+      "variant_of": "01-07-return",
+      "references": [
+        {
+          "role": "start_image",
+          "file": "keys/bloom/orbit-entry.png"
+        },
+        {
+          "role": "image",
+          "file": "keys/bloom/04-studio.webp"
+        },
+        {
+          "role": "end_image",
+          "file": "brand/ekza.webp"
+        }
+      ]
+    }
+  ]
+}

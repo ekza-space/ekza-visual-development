@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>EKZA Space · Визуальная разработка</title>
+<link rel="stylesheet" href="web/style.css">
+<link rel="icon" href="web/thumbs/brand-ekza.webp">
+<script defer src="web/data.js"></script><script defer src="web/viewer.js"></script>
+</head>
+<body>
+<header>
+  <a class="mark" href="#home">EKZA<span>Space</span></a>
+  <span class="small edition"><i></i> Visual development</span>
+  <nav aria-label="Разделы"><a href="#gallery">Кадры</a><a href="#recipes">Промпты</a><a href="#orbit">3D</a></nav>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="intro">
+      <div class="small" id="kicker"></div>
+      <h1 id="title"></h1><p id="summary"></p>
+      <button id="switch"></button>
+      <div class="pager"><button id="previous" aria-label="Предыдущий кадр">←</button><span id="folio" class="small"></span><button id="next" aria-label="Следующий кадр">→</button></div>
+    </div>
+    <div class="strip" id="strip"></div>
+  </section>
+  <section id="gallery">
+    <div class="row"><h2>Атлас кадров</h2><span class="small" id="quantity"></span></div>
+    <div class="filters" id="groups"></div>
+    <div id="grid"></div>
+  </section>
+  <section id="recipes">
+    <div class="row"><h2>Промпты</h2><span class="small" id="matches"></span></div>
+    <div class="finder">
+      <input type="search" aria-label="Поиск по тексту промптов" placeholder="Ищи в тексте, например kitten">
+      <select id="state" aria-label="Статус"><option value="">Все запросы</option><option value="used">Использованные</option><option value="draft">Варианты</option></select>
+      <select id="ratio" aria-label="Формат"><option value="">Все форматы</option><option>9:16</option><option>16:9</option><option>1:1</option></select>
+    </div>
+    <div id="results"></div>
+  </section>
+  <section id="orbit">
+    <a href="models/orbit/turn.webp"><img src="web/thumbs/models-orbit-turn.webp" alt="Риг Orbit в повороте" loading="lazy"></a>
+    <div><span class="small">3D / Orbit</span><h2>Пять форм,<br>один жест</h2>
+      <p>В базовой сцене Blender доступны 16 контроллеров. В сцене Hello персонаж поднимает руку и возвращается в позу знака. GLB содержит скелет и пример движения на 96 кадров.</p>
+      <div class="filters"><a href="models/orbit/Orbit-Rig.blend" download>Blender ↓</a><a href="models/orbit/Orbit.glb" download>GLB ↓</a><a href="models/orbit/Guide.md">Управление ↗</a></div>
+    </div>
+  </section>
+</main>
+<footer><span>EKZA Space</span><a href="README.ru.md">О проекте</a><a href="docs/style.md">Стиль</a><a href="catalog.json">JSON</a><a href="#home">Наверх ↑</a></footer>
+<dialog id="viewer" aria-labelledby="modal-title"><div class="top"><b id="modal-title"></b><button id="close" aria-label="Закрыть">×</button></div><div id="content"></div></dialog>
+</body></html>

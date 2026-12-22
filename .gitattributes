@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+*.glb binary
+*.blend binary
+
+# Preserve the exact wording and spacing of archived input.
+prompts/used/*.txt whitespace=-blank-at-eol

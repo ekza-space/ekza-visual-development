@@ -2,6 +2,8 @@
 *.png binary
 *.webp binary
 *.jpg binary
+brand/logo/Print/*.pdf binary
+brand/logo/Print/*.eps binary
 *.glb binary
 *.blend binary
 

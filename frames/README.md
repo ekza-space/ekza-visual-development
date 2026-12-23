@@ -71,4 +71,4 @@ Select a still to open the full image. Time is second:frame at 24 fps, counting 
 | Preview | Direction | Prompt |
 | --- | --- | --- |
 | [<img width="132" alt="Pearl emblem" src="../web/thumbs/brand-pearl.webp">](../brand/pearl.webp) | **Pearl emblem**<br>Серебряная эмблема. Исходные пропорции героя и орбиты. | — |
-| [<img width="132" alt="EKZA lockup" src="../web/thumbs/brand-ekza.webp">](../brand/ekza.webp) | **EKZA lockup**<br>Оригинальное начертание для финала. Сохрани силуэт и интервалы между буквами. | — |
+| [<img width="132" alt="EKZA lockup" src="../web/thumbs/brand-ekza.webp">](../brand/ekza.webp) | **EKZA lockup**<br>Оригинальное начертание для финала. Сохрани силуэт и интервалы между буквами.<br>[Объёмный SVG](../brand/logo/EKZA.svg) · [Чёрный SVG](../brand/logo/EKZA-Black.svg) · [Белый SVG](../brand/logo/EKZA-White.svg) · [Знак](../brand/logo/Sign/EKZA-Sign.svg) · [Надпись](../brand/logo/Wordmark/EKZA-Wordmark-Black.svg) · [Иконка](../brand/logo/Sign/EKZA-Small-Black.svg) · [PNG](../brand/logo/PNG/EKZA.png) · [PDF](../brand/logo/Print/EKZA.pdf) · [EPS](../brand/logo/Print/EKZA-Black.eps) | — |

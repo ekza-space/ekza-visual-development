@@ -72,6 +72,13 @@ function openImage(i,r=findRecipe(i.prompt)){
   const description=el('div')
   description.append(el('p',i.note))
   if(i.source) description.append(button('Смотреть в сцене ↗',()=>openImage(findImage(i.source))))
+  if (i.downloads) {
+    const links=el('div',null,{className:'actions'})
+    for (const [label,file] of Object.entries(i.downloads)) {
+      links.append(el('a',label+' ↗',{href:file,target:'_blank',rel:'noopener'}))
+    }
+    description.append(el('h3','Файлы логотипа'),links)
+  }
   if (i.group==='model') {
     const links=el('div',null,{className:'actions'})
     links.append(link('Blender ↓',window.EKZA.models.blender),link('GLB ↓',window.EKZA.models.glb),link('Управление',window.EKZA.models.controls))

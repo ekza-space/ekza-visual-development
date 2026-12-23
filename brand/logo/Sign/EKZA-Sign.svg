@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="44 -12.5 512 512" role="img" aria-label="EKZA Space — знак" fill="#0c0c0e">
+  <title>EKZA Space — знак</title>
+  <defs>
+    <linearGradient id="ekza-rim-core" gradientUnits="userSpaceOnUse" x1="60" y1="259" x2="540" y2="259">
+      <stop offset="0" stop-color="#1d1d21"/>
+      <stop offset="0.12" stop-color="#0d0d0f"/>
+      <stop offset="0.5" stop-color="#121214"/>
+      <stop offset="0.79" stop-color="#0d0d10"/>
+      <stop offset="1" stop-color="#1f1e24"/>
+    </linearGradient>
+    <radialGradient id="ekza-rim-crown" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(357 0) rotate(10) scale(168 60)">
+      <stop offset="0" stop-color="#929299"/>
+      <stop offset="0.19" stop-color="#79797f"/>
+      <stop offset="0.37" stop-color="#5e5e64"/>
+      <stop offset="0.53" stop-color="#414148"/>
+      <stop offset="0.75" stop-color="#29292f" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#252529" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-rim-edge" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(261 255) scale(293.76 268.26)">
+      <stop offset="0.892" stop-color="#b9b9c3" stop-opacity="0"/>
+      <stop offset="0.939" stop-color="#b9b9c3" stop-opacity="0.012"/>
+      <stop offset="0.966" stop-color="#b9b9c3" stop-opacity="0.076"/>
+      <stop offset="0.98" stop-color="#b9b9c3" stop-opacity="0.169"/>
+      <stop offset="1" stop-color="#b9b9c3" stop-opacity="0.22"/>
+    </radialGradient>
+    <radialGradient id="ekza-rim-side" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(551 171) rotate(-22) scale(34 105)">
+      <stop offset="0" stop-color="#97979e" stop-opacity="0.9"/>
+      <stop offset="0.49" stop-color="#77777e" stop-opacity="0.57"/>
+      <stop offset="1" stop-color="#59595e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-lower-rim" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(300 255) scale(247 234)">
+      <stop offset="0.83" stop-color="#b1b1bd"/>
+      <stop offset="0.88" stop-color="#797984"/>
+      <stop offset="0.9" stop-color="#4c4d53"/>
+      <stop offset="0.93" stop-color="#26262b"/>
+      <stop offset="0.973" stop-color="#101013"/>
+      <stop offset="1" stop-color="#0c0c0f"/>
+    </radialGradient>
+    <linearGradient id="ekza-lower-shadow" gradientUnits="userSpaceOnUse" x1="202" y1="448" x2="383" y2="448">
+      <stop offset="0" stop-color="#111115" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#111115" stop-opacity="0.17"/>
+      <stop offset="0.76" stop-color="#0d0d0f" stop-opacity="0.76"/>
+      <stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <radialGradient id="ekza-lower-glint" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(532 305) rotate(14) scale(31 90)">
+      <stop offset="0" stop-color="#83838b"/>
+      <stop offset="0.55" stop-color="#59595f" stop-opacity="0.53"/>
+      <stop offset="1" stop-color="#393941" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-pearl-core" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(302 107) scale(60 61)">
+      <stop offset="0" stop-color="#0c0c0f"/>
+      <stop offset="0.57" stop-color="#060607"/>
+      <stop offset="0.75" stop-color="#08080a"/>
+      <stop offset="0.84" stop-color="#111114"/>
+      <stop offset="0.93" stop-color="#212126"/>
+      <stop offset="1" stop-color="#414145"/>
+    </radialGradient>
+    <radialGradient id="ekza-pearl-rim" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(354 80) scale(35 44)">
+      <stop offset="0" stop-color="#87878f"/>
+      <stop offset="0.45" stop-color="#3e3e45" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#15151b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-pearl-sheen" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(336 80) rotate(38) scale(79 66)">
+      <stop offset="0" stop-color="#d7d8dd"/>
+      <stop offset="0.12" stop-color="#aaabb2"/>
+      <stop offset="0.28" stop-color="#626369"/>
+      <stop offset="0.50" stop-color="#35363b"/>
+      <stop offset="0.72" stop-color="#1a1b1e"/>
+      <stop offset="0.90" stop-color="#0f1013" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#0a0a0d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-arch-shadow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(199 343) rotate(28) scale(54 52)">
+      <stop offset="0" stop-color="#303035"/>
+      <stop offset="0.31" stop-color="#202126"/>
+      <stop offset="0.62" stop-color="#101014"/>
+      <stop offset="1" stop-color="#070709"/>
+    </radialGradient>
+    <radialGradient id="ekza-arch-edge" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(241 298) rotate(20) scale(60 104)">
+      <stop offset="0" stop-color="#414149" stop-opacity="0.9"/>
+      <stop offset="0.38" stop-color="#242427" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#15151a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-arch-shoulder" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(447 266) rotate(-18) scale(58 115)">
+      <stop offset="0" stop-color="#58595f"/>
+      <stop offset="0.45" stop-color="#2a2b30"/>
+      <stop offset="0.75" stop-color="#1a1b1f" stop-opacity="0.37"/>
+      <stop offset="1" stop-color="#111115" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-arch-ambient" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(330 177) rotate(21) scale(114 87)">
+      <stop offset="0" stop-color="#444449"/>
+      <stop offset="0.47" stop-color="#313136" stop-opacity="0.74"/>
+      <stop offset="0.8" stop-color="#242429" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#17171c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-arch-sheen" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(373 175) rotate(32) scale(183 72)">
+      <stop offset="0" stop-color="#f4f5fa"/>
+      <stop offset="0.2" stop-color="#c6c7ce"/>
+      <stop offset="0.35" stop-color="#8b8c94"/>
+      <stop offset="0.50" stop-color="#61626a"/>
+      <stop offset="0.67" stop-color="#38393f" stop-opacity="0.93"/>
+      <stop offset="0.79" stop-color="#2b2c32" stop-opacity="0.62"/>
+      <stop offset="0.92" stop-color="#252529" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#212125" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ekza-leg-chrome" gradientUnits="userSpaceOnUse" x1="231" y1="348" x2="369" y2="348">
+      <stop offset="0" stop-color="#08080b"/>
+      <stop offset="0.108" stop-color="#050506"/>
+      <stop offset="0.24" stop-color="#0c0c0f"/>
+      <stop offset="0.425" stop-color="#25252a"/>
+      <stop offset="0.56" stop-color="#08080a"/>
+      <stop offset="0.68" stop-color="#060608"/>
+      <stop offset="0.81" stop-color="#101014"/>
+      <stop offset="1" stop-color="#2c2c32"/>
+    </linearGradient>
+    <radialGradient id="ekza-leg-polish" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(376 240) rotate(54) scale(154 101)">
+      <stop offset="0" stop-color="#f4f5fa"/>
+      <stop offset="0.28" stop-color="#c1c2c7"/>
+      <stop offset="0.38" stop-color="#7b7c82"/>
+      <stop offset="0.5" stop-color="#4d4e54"/>
+      <stop offset="0.62" stop-color="#292b2e"/>
+      <stop offset="0.76" stop-color="#161619" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#111216" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ekza-leg-right" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(378 312) scale(31 88)">
+      <stop offset="0" stop-color="#83838c" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#37373e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ekza-leg-reflection" gradientUnits="userSpaceOnUse" x1="300" y1="386" x2="300" y2="423">
+      <stop offset="0" stop-color="#39393f" stop-opacity="0"/>
+      <stop offset="0.49" stop-color="#39393f" stop-opacity="0.12"/>
+      <stop offset="0.84" stop-color="#39393f" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#4b4b52" stop-opacity="0.91"/>
+    </linearGradient>
+  </defs>
+  <g id="ekza-symbol">
+    <g id="ekza-orbit-top">
+      <path id="ekza-rim-core-surface" fill="url(#ekza-rim-core)" d="M77 350 C60.2 320.8 52 287.6 52 255 C52 116 170 0 300 0 C430 0 548 116 548 255 C548 287.6 539.8 320.8 523 350 C530.4 318 533 296 533 267 C533 141 428 21.5 300 21.5 C172 21.5 67 141 67 267 C67 296 69.6 318 77 350Z"/>
+      <path id="ekza-rim-crown-surface" fill="url(#ekza-rim-crown)" d="M77 350 C60.2 320.8 52 287.6 52 255 C52 116 170 0 300 0 C430 0 548 116 548 255 C548 287.6 539.8 320.8 523 350 C530.4 318 533 296 533 267 C533 141 428 21.5 300 21.5 C172 21.5 67 141 67 267 C67 296 69.6 318 77 350Z"/>
+      <path id="ekza-rim-edge-surface" fill="url(#ekza-rim-edge)" d="M77 350 C60.2 320.8 52 287.6 52 255 C52 116 170 0 300 0 C430 0 548 116 548 255 C548 287.6 539.8 320.8 523 350 C530.4 318 533 296 533 267 C533 141 428 21.5 300 21.5 C172 21.5 67 141 67 267 C67 296 69.6 318 77 350Z"/>
+      <path id="ekza-rim-side-surface" fill="url(#ekza-rim-side)" d="M77 350 C60.2 320.8 52 287.6 52 255 C52 116 170 0 300 0 C430 0 548 116 548 255 C548 287.6 539.8 320.8 523 350 C530.4 318 533 296 533 267 C533 141 428 21.5 300 21.5 C172 21.5 67 141 67 267 C67 296 69.6 318 77 350Z"/>
+    </g>
+    <g id="ekza-orbit-bottom">
+      <path id="ekza-lower-rim-surface" fill="url(#ekza-lower-rim)" d="M80 254 C80 365 179 465 300 465 C421 465 520 365 520 254 C524.2 268.5 526 282 526 295 C526 398 423.5 487 300 487 C176.5 487 74 398 74 295 C74 282 75.8 268.5 80 254Z"/>
+      <path id="ekza-lower-shadow-surface" fill="url(#ekza-lower-shadow)" d="M80 254 C80 365 179 465 300 465 C421 465 520 365 520 254 C524.2 268.5 526 282 526 295 C526 398 423.5 487 300 487 C176.5 487 74 398 74 295 C74 282 75.8 268.5 80 254Z"/>
+      <path id="ekza-lower-glint-surface" fill="url(#ekza-lower-glint)" d="M80 254 C80 365 179 465 300 465 C421 465 520 365 520 254 C524.2 268.5 526 282 526 295 C526 398 423.5 487 300 487 C176.5 487 74 398 74 295 C74 282 75.8 268.5 80 254Z"/>
+    </g>
+    <g id="ekza-head">
+      <path id="ekza-pearl-core-surface" fill="url(#ekza-pearl-core)" d="M300 66.5 A50.5 50.5 0 1 1 300 167.5 A50.5 50.5 0 1 1 300 66.5Z"/>
+      <path id="ekza-pearl-rim-surface" fill="url(#ekza-pearl-rim)" d="M300 66.5 A50.5 50.5 0 1 1 300 167.5 A50.5 50.5 0 1 1 300 66.5Z"/>
+      <path id="ekza-pearl-sheen-surface" fill="url(#ekza-pearl-sheen)" d="M300 66.5 A50.5 50.5 0 0 1 325.25 73.265717 C334.9 79.4 342 90.3 342 100.75 C342 122 322 141 295 141 C274 141 258 125.5 258 108 C258 84.9 276.2 66.5 300 66.5Z"/>
+    </g>
+    <g id="ekza-arms">
+      <path id="ekza-arch-shadow-surface" fill="url(#ekza-arch-shadow)" d="M159 309 C159 252 220 176 300 176 C380 176 441 252 441 309 C441 325.5 430 336.5 415.5 336.5 C398.1 336.5 385.5 323.6 382.5 304 C376.5 264.8 341.5 233.5 300 233.5 C258.5 233.5 223.5 264.8 217.5 304 C214.5 323.6 201.9 336.5 184.5 336.5 C170 336.5 159 325.5 159 309Z"/>
+      <path id="ekza-arch-edge-surface" fill="url(#ekza-arch-edge)" d="M159 309 C159 252 220 176 300 176 C380 176 441 252 441 309 C441 325.5 430 336.5 415.5 336.5 C398.1 336.5 385.5 323.6 382.5 304 C376.5 264.8 341.5 233.5 300 233.5 C258.5 233.5 223.5 264.8 217.5 304 C214.5 323.6 201.9 336.5 184.5 336.5 C170 336.5 159 325.5 159 309Z"/>
+      <path id="ekza-arch-shoulder-surface" fill="url(#ekza-arch-shoulder)" d="M159 309 C159 252 220 176 300 176 C380 176 441 252 441 309 C441 325.5 430 336.5 415.5 336.5 C398.1 336.5 385.5 323.6 382.5 304 C376.5 264.8 341.5 233.5 300 233.5 C258.5 233.5 223.5 264.8 217.5 304 C214.5 323.6 201.9 336.5 184.5 336.5 C170 336.5 159 325.5 159 309Z"/>
+      <path id="ekza-arch-ambient-surface" fill="url(#ekza-arch-ambient)" d="M159 309 C159 252 220 176 300 176 C380 176 441 252 441 309 C441 325.5 430 336.5 415.5 336.5 C398.1 336.5 385.5 323.6 382.5 304 C376.5 264.8 341.5 233.5 300 233.5 C258.5 233.5 223.5 264.8 217.5 304 C214.5 323.6 201.9 336.5 184.5 336.5 C170 336.5 159 325.5 159 309Z"/>
+      <path id="ekza-arch-sheen-surface" fill="url(#ekza-arch-sheen)" d="M159 309 C159 252 220 176 300 176 C380 176 441 252 441 309 C427 267 372 233.5 300 233.5 C258.5 233.5 223.5 264.8 217.5 304 C214.5 323.6 201.9 336.5 184.5 336.5 C170 336.5 159 325.5 159 309Z"/>
+    </g>
+    <g id="ekza-legs">
+      <path id="ekza-leg-chrome-surface" fill="url(#ekza-leg-chrome)" d="M231 303 C231 269.5 261 243 300 243 C339 243 369 269.5 369 303 V391 C369 407.29 355.79 420.5 339.5 420.5 C323.21 420.5 310 407.29 310 391 V301.5 C310 295.95 305.66 292 300 292 C294.34 292 290 295.95 290 301.5 V391 C290 407.29 276.79 420.5 260.5 420.5 C244.21 420.5 231 407.29 231 391Z"/>
+      <path id="ekza-leg-polish-surface" fill="url(#ekza-leg-polish)" d="M231 303 C231 269.5 261 243 300 243 C339 243 369 269.5 369 303 V391 C369 407.29 355.79 420.5 339.5 420.5 C323.21 420.5 310 407.29 310 391 V301.5 C310 295.95 305.66 292 300 292 C294.34 292 290 295.95 290 301.5 V391 C290 407.29 276.79 420.5 260.5 420.5 C244.21 420.5 231 407.29 231 391Z"/>
+      <path id="ekza-leg-right-surface" fill="url(#ekza-leg-right)" d="M231 303 C231 269.5 261 243 300 243 C339 243 369 269.5 369 303 V391 C369 407.29 355.79 420.5 339.5 420.5 C323.21 420.5 310 407.29 310 391 V301.5 C310 295.95 305.66 292 300 292 C294.34 292 290 295.95 290 301.5 V391 C290 407.29 276.79 420.5 260.5 420.5 C244.21 420.5 231 407.29 231 391Z"/>
+      <path id="ekza-leg-reflection-surface" fill="url(#ekza-leg-reflection)" d="M231 303 C231 269.5 261 243 300 243 C339 243 369 269.5 369 303 V391 C369 407.29 355.79 420.5 339.5 420.5 C323.21 420.5 310 407.29 310 391 V301.5 C310 295.95 305.66 292 300 292 C294.34 292 290 295.95 290 301.5 V391 C290 407.29 276.79 420.5 260.5 420.5 C244.21 420.5 231 407.29 231 391Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 # EKZA Space · Visual Development
 
-[Русская версия](README.ru.md) · [Frame library](frames/README.md) · [Prompt library](prompts/README.md) · [Orbit rig](models/orbit/README.md) · [New study](studies/README.md)
+[Русская версия](README.ru.md) · [EKZA logos](brand/logo/) · [Frame library](frames/README.md) · [Prompt library](prompts/README.md) · [Orbit rig](models/orbit/README.md) · [New study](studies/README.md)
 
 **How much can a character change and still look like itself?** A floating head, an arc for arms and two stubby legs carry every scene. The first story changes their material. The second gives two friends the wrong faces.
 
@@ -38,6 +38,7 @@ The [original EKZA homepage background](keys/portals/world-portal.jpg) is the st
 
 | Material | What to look for |
 | --- | --- |
+| [EKZA logo kit](brand/logo/) | Editable [shaded](brand/logo/EKZA.svg), [black](brand/logo/EKZA-Black.svg) and [white](brand/logo/EKZA-White.svg) SVGs, separate symbols and lettering, small icons, transparent PNGs and print files. |
 | [41 stills](frames/README.md) | 16 edited frames, 14 reference images, 6 expressions, 3 rig renders and 2 brand marks. Full-size files open from each thumbnail. |
 | [25 prompts](prompts/README.md) | 11 production prompts and 14 untested adaptations for 9:16 and 16:9. Text, settings and reference order are linked. |
 | [Blender](models/orbit/Orbit-Rig.blend) · [GLB](models/orbit/Orbit.glb) | The Orbit silhouette, a pose rig and a baked greeting. Facial expressions and clothing belong to the visual studies. |

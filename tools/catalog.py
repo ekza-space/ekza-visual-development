@@ -5,6 +5,7 @@ import json
 import re
 import shutil
 import subprocess
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,14 +35,38 @@ def stamp(frame, fps):
     return f"{frame//fps:02d}:{frame%fps:02d}"
 
 
+def check_logo(path, content):
+    """Keep the extra artwork formats local to the logo kit."""
+    if path.suffix == ".svg":
+        require(path.parent in {Path("brand/logo"), Path("brand/logo/Sign"), Path("brand/logo/Wordmark")}, path)
+        ns = "{http://www.w3.org/2000/svg}"
+        tags = {ns + tag for tag in ("svg", "title", "g", "path", "defs", "linearGradient", "radialGradient", "stop")}
+        require(b"<!DOCTYPE" not in content and b"<?xml-stylesheet" not in content, path)
+        root = ET.fromstring(content)
+        require(root.tag == ns + "svg" and root.find(".//" + ns + "path") is not None, path)
+        for node in root.iter():
+            require(node.tag in tags, path)
+            for key, value in node.attrib.items():
+                require(not key.lower().startswith("on") and key not in ("style", "href", "{http://www.w3.org/1999/xlink}href"), path)
+                if "url(" in value.lower():
+                    require(re.fullmatch(r"url\(#[a-zA-Z0-9_-]+\)", value), path)
+    else:
+        signatures = {".pdf": b"%PDF-", ".eps": b"%!PS-Adobe-3.0 EPSF-"}
+        require(path.parent == Path("brand/logo/Print") and path.suffix in signatures
+                and content.startswith(signatures[path.suffix]), path)
+
+
 def tracked():
     raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
     names = set(raw.decode().strip("\0").split("\0"))
     for name in sorted(names):
         p = asset(name)
-        require(name in (".gitignore", ".gitattributes") or p.suffix.lower() in ALLOWED, name)
         require(not set(Path(name).parts).intersection({"private-local", ".work", "private", "local"}), name)
+        vector = p.suffix in {".svg", ".eps", ".pdf"}
+        require(name in (".gitignore", ".gitattributes") or p.suffix.lower() in ALLOWED or vector, name)
         head = p.read_bytes()
+        if vector:
+            check_logo(Path(name), head)
         require(head[4:8] != b"ftyp" and not head.startswith((b"PK\x03\x04", b"\x1aE\xdf\xa3", b"GIF8"))
                 and head[8:12] not in (b"AVI ", b"WAVE"), "Media or archive: " + name)
         if p.suffix == ".webp":
@@ -107,7 +132,11 @@ def compile_catalog(update=False, previews=False):
                 key = image["prompt"]
                 require(key in ids, key)
                 text = f"[{key}](../prompts/used/{key}.txt)"
-            frames.append(f'| [<img width="132" alt="{label}" src="../{preview}">](../{path}) | **{label}**{moment}<br>{image["note"]} | {text} |')
+            note = image["note"]
+            if downloads := image.get("downloads"):
+                needed.update(downloads.values())
+                note += "<br>" + " · ".join(f"[{label}](../{file})" for label, file in downloads.items())
+            frames.append(f'| [<img width="132" alt="{label}" src="../{preview}">](../{path}) | **{label}**{moment}<br>{note} | {text} |')
         frames.append("")
     require(all(i["group"] in GROUPS for i in images), "Unknown image group")
     lines = ["# EKZA Space · Prompt library", "",

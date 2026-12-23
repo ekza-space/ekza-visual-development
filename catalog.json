@@ -312,6 +312,17 @@
       "file": "brand/ekza.webp",
       "group": "brand",
       "title": "EKZA lockup",
+      "downloads": {
+        "Объёмный SVG": "brand/logo/EKZA.svg",
+        "Чёрный SVG": "brand/logo/EKZA-Black.svg",
+        "Белый SVG": "brand/logo/EKZA-White.svg",
+        "Знак": "brand/logo/Sign/EKZA-Sign.svg",
+        "Надпись": "brand/logo/Wordmark/EKZA-Wordmark-Black.svg",
+        "Иконка": "brand/logo/Sign/EKZA-Small-Black.svg",
+        "PNG": "brand/logo/PNG/EKZA.png",
+        "PDF": "brand/logo/Print/EKZA.pdf",
+        "EPS": "brand/logo/Print/EKZA-Black.eps"
+      },
       "note": "Оригинальное начертание для финала. Сохрани силуэт и интервалы между буквами."
     }
   ],

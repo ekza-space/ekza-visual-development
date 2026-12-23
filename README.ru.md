@@ -1,6 +1,6 @@
 # EKZA Space · Визуальная разработка
 
-[English](README.md) · [Логотипы EKZA](brand/logo/) · [Кадры](frames/README.md) · [Промпты](prompts/README.md) · [Риг Orbit](models/orbit/README.md) · [Следующий выпуск](studies/README.md)
+[English](README.md) · [Логотипы EKZA](brand/logo/) · [Кадры](frames/README.md) · [Промпты](prompts/README.md) · [Риг Orbit](models/orbit/README.md) · [Котёнок](models/orbit-kitten/) · [Следующий выпуск](studies/README.md)
 
 **Как далеко можно зайти в превращениях, чтобы зритель всё ещё узнавал героя?** В первой истории меняется материал. Во второй двое друзей примеряют лица друг друга. Следить за ними помогают три простые формы, ромашка и старая оранжевая куртка.
 
@@ -30,10 +30,16 @@
 
 [Оригинальный фон главной EKZA](keys/portals/world-portal.jpg) задаёт начало истории об OMOBA. Синий проводник переводит взгляд на светящееся кольцо. Камера спускается по мосту к авторам персонажа, а затем следует за героем через портал в игру. В исходном JPEG 1920 × 1071 нет текста и карточек сайта.
 
+## Orbit Kitten · EKZA Studio
+
+[![Котёнок в лавандовом худи в прыжке](web/thumbs/models-orbit-kitten-Orbit-Kitten.webp)](models/orbit-kitten/)
+
+[Котёнок из сцены обмена](cast/02-kitten.webp) получил голову и две дуги от Orbit. У него [свой риг и четырёхсекундное приветствие](models/orbit-kitten/). Скачай [интерактивное превью](models/orbit-kitten/Orbit-Kitten.html) для просмотра без сети или открой [сцену Blender](models/orbit-kitten/Orbit-Kitten.blend), [проект Studio](models/orbit-kitten/Orbit-Kitten.ekzanim) или [GLB с анимацией](models/orbit-kitten/Orbit-Kitten.glb).
+
 ## Как смотреть и продолжать
 
 - Скачай репозиторий и открой **[index.html](index.html)** в браузере. Поиск работает без интернета. Нажми на кадр, чтобы увидеть промпт, порядок входных изображений и близкие варианты.
-- На GitHub открой [атлас из 41 изображения](frames/README.md) и [каталог 25 промптов](prompts/README.md). В первом выпуске исходные опорные кадры квадратные. Основной формат показа — 9:16. Для 16:9 есть своя траектория камеры.
+- На GitHub открой [атлас из 42 изображений](frames/README.md) и [каталог 25 промптов](prompts/README.md). В первом выпуске исходные опорные кадры квадратные. Основной формат показа — 9:16. Для 16:9 есть своя траектория камеры.
 - В [комплекте логотипов](brand/logo/) есть [объёмный](brand/logo/EKZA.svg), [чёрный](brand/logo/EKZA-Black.svg) и [белый](brand/logo/EKZA-White.svg) SVG, отдельные знак и надпись, иконки, прозрачные PNG и файлы для печати.
 - Для работы с силуэтом есть [Blender](models/orbit/Orbit-Rig.blend), [GLB](models/orbit/Orbit.glb) и [инструкция по управлению](models/orbit/Guide.md). Мимика и костюмы представлены изображениями.
 - Для новой идеи прочти [правила стиля](docs/style.md), [разбор камеры и стыков](docs/camera.md) и [инструкцию для следующего автора](AGENTS.md). Черновик создаётся командой `python3 tools/catalog.py new 04-echo`.

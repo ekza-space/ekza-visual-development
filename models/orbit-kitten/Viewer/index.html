@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbit Kitten • EKZA Studio</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;color:#fff;color-scheme:dark;font:15px/1.25 -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif}body{--glow:#7cebf9;--gutter:clamp(18px,3vw,56px);background:radial-gradient(ellipse at 77% 11%,#a0487226,transparent 45%),radial-gradient(ellipse at 52% 65%,#223273 0%,#0f183f 44%,#090c23 76%,#060919 100%);overflow:hidden;user-select:none;display:flex;flex-direction:column;min-height:320px}
+header,.hud,nav,.meta,.bar,.playback,.tools,button,a{display:flex;align-items:center}
+header,.hud{justify-content:space-between}header{padding:max(20px,env(safe-area-inset-top)) var(--gutter) 0;gap:12px;z-index:2}
+.meta{gap:20px}.brand{width:103px;height:auto}.title{padding-left:20px;border-left:1px solid #ffffff38;line-height:27px;font-weight:540;font-size:17px;letter-spacing:-.04em}
+button,a{background:none;border:none;color:inherit;font:inherit;justify-content:center;cursor:pointer;text-decoration:none;touch-action:manipulation;transition:background .16s ease,color .16s ease}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--glow);outline-offset:3px}button:hover,a:hover{background:#ffffff14}button,a{border-radius:100px}svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav,.bar,.tools{padding:4px;border:1px solid #a9cbff30;background:#080d249e;border-radius:60px;gap:3px}nav button{font-weight:530;font-size:14px;min-height:36px;padding:0 17px;color:#c1c9e3}
+nav button[aria-pressed=true]{color:#faffff;background:#314161;box-shadow:inset 0 0 0 1px #c1f9ff34}
+#view{position:relative;flex:1;min-height:0;isolation:isolate}canvas{height:100%;width:100%;display:block;cursor:grab;touch-action:none;outline:none}canvas:active{cursor:grabbing}
+#drag{position:absolute;top:1%;bottom:0;left:50%;width:44px;transform:translateX(-50%);background:linear-gradient(to bottom,transparent,#e9ffff 18%,#e9ffff 82%,transparent) center/1px 100% no-repeat;touch-action:none;cursor:ew-resize;display:flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}#drag b{width:38px;height:38px;display:grid;place-items:center;border-radius:48px;border:1px solid #acffffa0;background:#132045e6;color:var(--glow);box-shadow:0 4px 12px #0004}
+.hud{padding:0 var(--gutter) max(22px,env(safe-area-inset-bottom));flex-wrap:wrap;gap:10px;z-index:2}
+.tools{padding:3px}.tools button,.tools a{width:40px;height:40px}.tools a{color:var(--glow)}.tools svg{width:19px;height:19px}
+.playback{gap:14px;position:absolute;left:50%;transform:translateX(-50%)}.bar{padding:5px 18px 5px 5px;gap:15px;min-height:50px}
+#play{color:#061126;background:var(--glow);height:40px;width:40px}#play:hover{background:white}#play svg{fill:currentColor;stroke:none}
+#frames{appearance:none;display:block;background:linear-gradient(90deg,var(--glow) var(--pct,48%),#fafcff30 var(--pct,48%)) center/100% 3px no-repeat;width:clamp(132px,20vw,310px);margin:0;height:36px;cursor:pointer;touch-action:none}
+#frames::-webkit-slider-thumb{appearance:none;background:#edffff;border-radius:16px;width:12px;height:12px;box-shadow:0 0 13px #64e9fc7a}
+#frames::-moz-range-thumb{background:#edffff;border:0;border-radius:16px;width:12px;height:12px}
+output{font:13px ui-monospace,SFMono-Regular,monospace;color:#c6d2ee;white-space:nowrap}output strong{color:white;font-weight:500}
+.hint{font-size:13px;line-height:1.65;color:#a6b3d1}.hint strong{font-size:15px;color:#fff;font-weight:540;letter-spacing:-.02em}
+#status{position:absolute;left:50%;top:50%;width:min(400px,88%);transform:translate(-50%,-50%);text-align:center;line-height:1.6;color:#dceafb}
+#poses{display:flex;position:absolute;left:var(--gutter);top:50%;transform:translateY(-50%);gap:7px;flex-direction:column;align-items:flex-start}
+#poses button{font-size:14px;padding:10px 15px;gap:9px;color:#c5d1e8}#poses button:before{content:"";width:6px;height:6px;border-radius:50%;background:#a6b8d859}#poses button[aria-pressed=true]{color:white;background:#90defb12}#poses button[aria-pressed=true]:before{background:var(--glow);box-shadow:0 0 9px #31eaffaa}
+@media(max-width:960px),(max-aspect-ratio:5/4){.hint{display:none}.playback{position:static;transform:none}.hud{justify-content:center}#frames{width:min(36vw,295px)}#poses{position:static;transform:none;flex-direction:row;justify-content:center;gap:0;margin:0 0 12px}#poses button{font-size:13px;min-height:40px;padding:6px 10px}}
+@media(max-width:670px){header{flex-direction:column;gap:16px}.brand{width:86px}.title{font-size:15px;padding-left:15px;line-height:20px}.meta{gap:15px}nav button{min-height:34px;padding:0 16px;font-size:13px}.bar{gap:11px;padding-right:12px;min-height:46px}.hud{justify-content:space-between;flex-wrap:nowrap;gap:8px}#play{height:36px;width:36px}#frames{width:auto;min-width:50px;flex:1;height:34px}output{font-size:11px}.tools a,.tools button{width:36px;height:36px}.playback,.bar{min-width:0;flex:1}.hud{margin:auto;width:min(100%,490px)}#poses button{font-size:12px;gap:6px;padding-inline:8px}}
+@media(max-height:540px) and (orientation:landscape){header{flex-direction:row;padding-top:8px}nav button{min-height:28px;font-size:12px;padding:0 12px}.meta{gap:12px}.brand{width:70px}.title{font-size:14px;padding-left:12px;line-height:19px}.hud{padding-bottom:8px}.hint{display:none}#poses{position:absolute;top:50%;transform:translateY(-50%);flex-direction:column}#poses button{font-size:12px;padding:6px 10px}#frames{width:23vw}.playback{position:static;transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="meta"><img class="brand" alt="EKZA" src="data:image/svg+xml;base64,{{LOGO}}"><div class="title">Orbit Kitten</div></div>
+<nav aria-label="Вид модели"><button data-mode="beauty" aria-pressed="true">Модель</button><button data-mode="split" aria-pressed="false">Сравнить</button><button data-mode="rig" aria-pressed="false">Скелет</button></nav>
+</header>
+<div id="view">
+<canvas aria-label="Трёхмерная модель котёнка. Вращай мышью или пальцем. Приближай колёсиком или разведением пальцев."></canvas>
+<div id="status" role="status">Открываем модель…</div>
+<div id="drag" role="slider" aria-label="Граница скелета и модели" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0" hidden><b><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5m8-10 5 5-5 5"/></svg></b></div>
+</div>
+<div id="poses" aria-label="Ключевые позы"><button data-frame="0">Стойка</button><button data-frame="41">Присед</button><button data-frame="57">Прыжок</button><button data-frame="93">Привет</button></div>
+<footer class="hud">
+<div class="hint"><strong>Hop and Hello</strong><br>4 с 　·　 30 кадров/с</div>
+<div class="playback"><div class="bar">
+<button id="play" aria-label="Пауза"><svg viewBox="0 0 24 24"><path id="symbol"/></svg></button>
+<input type="range" id="frames" min="0" max="119" step="1" value="57" aria-label="Кадр">
+<output for="frames"><strong id="number">058</strong> / 120</output>
+</div></div>
+<div class="tools">
+<button id="reset" aria-label="Вернуть камеру" title="Вернуть камеру"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2.7 8.4M3 4v6h6"/></svg></button>
+<a id="save" download="Orbit-Kitten.glb" title="Скачать модель с анимацией (.glb)" aria-label="Скачать модель с анимацией"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+</div>
+</footer>
+<script type="application/octet-stream" id="asset">{{GLB}}</script>
+<script>{{APP}}</script>
+</body></html>

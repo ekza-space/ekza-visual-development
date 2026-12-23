@@ -12,6 +12,11 @@ local/
 *.7z
 *.rar
 *.blend[0-9]*
+models/orbit-kitten/Source/tex/
+models/orbit-kitten/tmp/
+models/orbit-kitten/QA/
+models/orbit-kitten/*.vrm
+models/orbit-kitten/*.vrma
 **/Renders/
 **/work/
 *.exr

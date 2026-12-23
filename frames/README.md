@@ -65,6 +65,7 @@ Select a still to open the full image. Time is second:frame at 24 fps, counting 
 | [<img width="132" alt="Orbit / Front" src="../web/thumbs/models-orbit-front.webp">](../models/orbit/front.webp) | **Orbit / Front**<br>Вид спереди. Три части героя и две независимые дуги орбиты. | — |
 | [<img width="132" alt="Orbit / Turn" src="../web/thumbs/models-orbit-turn.webp">](../models/orbit/turn.webp) | **Orbit / Turn**<br>Поворот показывает толщину дуг и объём силуэта. | — |
 | [<img width="132" alt="Orbit / Alpha" src="../web/thumbs/models-orbit-alpha.webp">](../models/orbit/alpha.webp) | **Orbit / Alpha**<br>Прозрачный фон для компоновки знака. | — |
+| [<img width="132" alt="Orbit Kitten / Hop and Hello" src="../web/thumbs/models-orbit-kitten-Orbit-Kitten.webp">](../models/orbit-kitten/Orbit-Kitten.png) | **Orbit Kitten / Hop and Hello**<br>Котёнок в лавандовом худи. Риг из 26 костей, прыжок и приветствие. Четыре секунды при 30 кадрах в секунду.<br>[3D](../models/orbit-kitten/Orbit-Kitten.html) · [Blender](../models/orbit-kitten/Orbit-Kitten.blend) · [EKZA Studio](../models/orbit-kitten/Orbit-Kitten.ekzanim) · [GLB](../models/orbit-kitten/Orbit-Kitten.glb) · [PNG · α](../models/orbit-kitten/Source/Pose-Alpha.png) · [Гид](../models/orbit-kitten/README.md) | — |
 
 ## Identity
 

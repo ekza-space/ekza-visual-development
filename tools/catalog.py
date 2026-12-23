@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Build the two GitHub indexes and the offline viewer data. No network calls."""
 import argparse
+import hashlib
 import json
 import re
 import shutil
 import subprocess
 import xml.etree.ElementTree as ET
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,6 +58,29 @@ def check_logo(path, content):
                 and content.startswith(signatures[path.suffix]), path)
 
 
+def studio_project(path):
+    """Only accept native Studio documents that embed the adjacent public GLB."""
+    require(path.relative_to(ROOT).parts[0] == "models", path)
+    glb = asset(path.relative_to(ROOT).with_suffix(".glb")).read_bytes()
+    digest = hashlib.sha256(glb).hexdigest()
+    model = f"assets/{digest}.glb"
+    with zipfile.ZipFile(path) as archive:
+        entries = archive.infolist()
+        require(len(entries) == 3 and set(archive.namelist()) == {
+            "manifest.json", "project.json", model
+        }, path)
+        require(all(i.file_size <= (len(glb) if i.filename == model else 8_000_000)
+                    for i in entries), path)
+        manifest = archive.read("manifest.json")
+        project = archive.read("project.json")
+        meta = json.loads(manifest)
+        require(meta["format"] == "ekza-animator-project" and
+                json.loads(project)["format"] == "ekza-animator-doc", path)
+        require(len(meta["assets"]) == 1 and meta["assets"][0]["path"] == model and
+                meta["assets"][0]["sha256"] == digest and archive.read(model) == glb, path)
+    return b"\n".join([manifest, project, glb])
+
+
 def tracked():
     raw = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
     names = set(raw.decode().strip("\0").split("\0"))
@@ -63,8 +88,11 @@ def tracked():
         p = asset(name)
         require(not set(Path(name).parts).intersection({"private-local", ".work", "private", "local"}), name)
         vector = p.suffix in {".svg", ".eps", ".pdf"}
-        require(name in (".gitignore", ".gitattributes") or p.suffix.lower() in ALLOWED or vector, name)
-        head = p.read_bytes()
+        studio = p.suffix == ".ekzanim"
+        require(name in (".gitignore", ".gitattributes") or p.suffix.lower() in ALLOWED or vector or studio, name)
+        if studio:
+            require(str(Path(name).with_suffix(".glb")) in names, name)
+        head = studio_project(p) if studio else p.read_bytes()
         if vector:
             check_logo(Path(name), head)
         require(head[4:8] != b"ftyp" and not head.startswith((b"PK\x03\x04", b"\x1aE\xdf\xa3", b"GIF8"))

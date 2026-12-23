@@ -342,6 +342,21 @@ window.EKZA = {
       "thumb": "web/thumbs/models-orbit-alpha.webp"
     },
     {
+      "file": "models/orbit-kitten/Orbit-Kitten.png",
+      "group": "model",
+      "title": "Orbit Kitten / Hop and Hello",
+      "note": "Котёнок в лавандовом худи. Риг из 26 костей, прыжок и приветствие. Четыре секунды при 30 кадрах в секунду.",
+      "downloads": {
+        "3D": "models/orbit-kitten/Orbit-Kitten.html",
+        "Blender": "models/orbit-kitten/Orbit-Kitten.blend",
+        "EKZA Studio": "models/orbit-kitten/Orbit-Kitten.ekzanim",
+        "GLB": "models/orbit-kitten/Orbit-Kitten.glb",
+        "PNG · α": "models/orbit-kitten/Source/Pose-Alpha.png",
+        "Гид": "models/orbit-kitten/README.md"
+      },
+      "thumb": "web/thumbs/models-orbit-kitten-Orbit-Kitten.webp"
+    },
+    {
       "file": "brand/pearl.webp",
       "group": "brand",
       "title": "Pearl emblem",

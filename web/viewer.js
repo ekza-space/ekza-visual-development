@@ -77,9 +77,9 @@ function openImage(i,r=findRecipe(i.prompt)){
     for (const [label,file] of Object.entries(i.downloads)) {
       links.append(el('a',label+' ↗',{href:file,target:'_blank',rel:'noopener'}))
     }
-    description.append(el('h3','Файлы логотипа'),links)
+    description.append(el('h3',i.group==='model'?'Файлы персонажа':'Файлы логотипа'),links)
   }
-  if (i.group==='model') {
+  if (i.group==='model' && !i.downloads) {
     const links=el('div',null,{className:'actions'})
     links.append(link('Blender ↓',window.EKZA.models.blender),link('GLB ↓',window.EKZA.models.glb),link('Управление',window.EKZA.models.controls))
     description.append(links)

@@ -8,4 +8,4 @@ Start with [the storyboards](README.md) or [the Russian edition](README.ru.md). 
 4. Store only shareable stills, models and source text. Keep video, sound, private references, credentials, service identifiers, private conversations and render caches outside Git. Check packed resources and file paths in new Blender files.
 5. Refresh the indexes after catalog edits. Review the staged files, run `python3 tools/catalog.py check`, then check the staged diff and attribution before publication.
 
-The two models describe the same base silhouette. Facial acting, costumes and the growing grass belong to the visual studies and are not controls on the base rig.
+The [base Orbit rig](models/orbit/) controls the sign. [Orbit Kitten](models/orbit-kitten/) adds its own pose rig, face, ears and hoodie. Keep its Studio project paired with the matching GLB. The offline viewer embeds a copy of the GLB. Keep author-only VRM exports local.

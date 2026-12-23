@@ -6,6 +6,10 @@ brand/logo/Print/*.pdf binary
 brand/logo/Print/*.eps binary
 *.glb binary
 *.blend binary
+*.ekzanim binary
 
 # Preserve the exact wording and spacing of archived input.
 prompts/used/*.txt whitespace=-blank-at-eol
+
+# Standalone viewer with embedded model, textures and bundled Three.js.
+models/orbit-kitten/Orbit-Kitten.html binary
